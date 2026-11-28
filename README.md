@@ -22,6 +22,8 @@ I am an Industrial Engineering student at Bilkent University interested in stati
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Gymnasium](https://img.shields.io/badge/Gymnasium-0081A5?style=for-the-badge&logo=openaigym&logoColor=white)
+![Stable Baselines3](https://img.shields.io/badge/Stable%20Baselines3-2E8B57?style=for-the-badge)
 
 **Dev Tools**
 
